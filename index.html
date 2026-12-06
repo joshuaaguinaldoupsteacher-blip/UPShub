@@ -635,7 +635,34 @@ html{scroll-behavior:smooth}
 @media(max-width:700px){.header-brand{min-height:65px}#layoutToggle{position:static;transform:none;margin-left:auto;flex-shrink:0;font-size:11px;padding:8px}.header-text{padding:0 75px}.header-brand:has(#layoutToggle){flex-wrap:wrap}.header-brand:has(#layoutToggle) #layoutToggle{margin:8px auto 0}.ups-modern .header-brand{flex-wrap:wrap}.ups-modern .header-text{flex:1;min-width:120px}.ups-modern .header-text h1{font-size:20px}.ups-modern .container{display:flex;flex-direction:column;width:94%;gap:16px}.ups-modern .container>section{width:100%;padding:18px}.ups-modern #modernHero{grid-template-columns:1fr;padding:24px}.modern-illustration svg{max-width:260px}.ups-modern .systems-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.ups-modern .system-link{padding:12px}.modern-resource-grid{grid-template-columns:1fr}.ups-modern .term-columns,.ups-modern .bow-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-</head>
+<style id="ups-compact-style">
+.ups-modern .container{grid-template-columns:1fr;gap:18px}
+.ups-modern #modernHero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:0;padding:26px;gap:28px}
+.ups-modern #modernHero h2{font-size:clamp(27px,3vw,43px)}
+.ups-modern #modernResources{grid-column:1/-1}
+.ups-modern .modern-resource-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.ups-modern .container>section.resource-section,.ups-modern .container>#portalAnnouncements{display:none}
+.ups-modern #modernAnnouncementPanel{background:#fff;border:1px solid #e3d8f1;border-radius:14px;padding:20px;min-width:0}
+#modernAnnouncementPanel h3{color:#4b2e83;font-size:20px;margin:0}
+#modernAnnouncementPanel ul{margin:14px 0 0;padding-left:21px;color:#4b2e83;max-height:220px;overflow:auto}
+#modernAnnouncementPanel li{padding:9px 0;border-bottom:1px solid #eee6f7;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.5}
+#modernAnnouncementPanel li:last-child{border:0}
+#announcementEditBtn{font:600 12px Arial;color:#4b2e83;background:#f3ecfc;border:1px solid #d9c8ee;border-radius:7px;padding:8px;cursor:pointer}
+#announcementEditBtn[hidden]{display:none!important}
+#upsResourceDialog,#upsAnnouncementDialog{border:0;border-radius:16px;padding:0;width:min(94vw,1000px);max-height:88vh;color:#25183a;box-shadow:0 20px 70px #24123855;position:fixed;margin:auto;inset:0;overflow:auto}
+#upsAnnouncementDialog{width:min(94vw,620px)}
+#upsResourceDialog::backdrop,#upsAnnouncementDialog::backdrop{background:#24123899}
+.ups-dialog-head{position:sticky;top:0;background:#4b2e83;color:white;display:flex;justify-content:space-between;align-items:center;padding:17px 22px;z-index:5;gap:15px}
+.ups-dialog-head button{background:#ffffff20;color:white;border:1px solid #ffffff55;border-radius:7px;padding:5px 12px;font-size:20px;cursor:pointer}
+#upsResourceBody,#upsAnnouncementBody{padding:20px}
+#upsResourceBody>.resource-section{display:block!important;margin:0;box-shadow:none;padding:0}
+#upsResourceBody>.resource-section>.section-title{display:none}
+#upsAnnouncementText{display:block;width:100%;min-height:200px;resize:vertical;border:1px solid #cbb8e4;border-radius:8px;padding:12px;font:15px/1.5 Arial;margin:12px 0}
+#upsAnnouncementBody p{font-size:14px;line-height:1.5;color:#62536f}
+#upsAnnouncementBody .modern-btn{cursor:pointer}
+@media(max-width:1050px){.ups-modern .modern-resource-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.ups-modern #modernHero{grid-template-columns:1fr;padding:20px}.ups-modern .modern-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head>
 
 
 <body class="access-locked">
@@ -675,7 +702,7 @@ html{scroll-behavior:smooth}
       <div class="header-text">
         <h1>UPS Teacher Resource Portal</h1>
         <p>School Files and Weekly Resources</p>
-      </div><nav id="modernNav" aria-label="Portal navigation"><a href="#modernHero">Home</a><a href="#managementSystemsTitle">Systems</a><a href="#modernResources">Resources</a><a href="#portalAnnouncements">Announcements</a></nav><button type="button" id="layoutToggle" aria-pressed="false" title="Switch homepage layout">◈ Modern View</button>
+      </div><nav id="modernNav" aria-label="Portal navigation"><a href="#modernHero">Home</a><a href="#managementSystemsTitle">Systems</a><a href="#modernResources">Resources</a><a href="#modernAnnouncementPanel">Announcements</a></nav><button type="button" id="layoutToggle" aria-pressed="false" title="Switch homepage layout">◈ Modern View</button>
     </div>
   </header>
     <div class="portal-access-bar" id="portalAccessBar" hidden>
@@ -685,7 +712,7 @@ html{scroll-behavior:smooth}
 
 
 
-  <main class="container"><section id="modernHero" aria-label="Welcome to UPShub"><div><div class="modern-eyebrow">Universal Philippine School · UPShub</div><h2>One Hub for <em>Teaching, Learning and School Management</em></h2><p>Access school systems, teaching resources, academic tools, and important updates — all in one place.</p><div class="modern-actions"><a class="modern-btn" href="#managementSystemsTitle">Explore Systems →</a><a class="modern-btn secondary" href="#modernResources">Browse Resources</a></div></div><div class="modern-illustration" aria-hidden="true"><svg viewBox="0 0 460 270" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="upsHeroGradient" x2="1" y2="1"><stop stop-color="#9f7ad6"/><stop offset="1" stop-color="#4b2e83"/></linearGradient></defs><circle cx="250" cy="130" r="122" fill="#e6d7f7"/><circle cx="386" cy="48" r="22" fill="#fff" opacity=".65"/><path d="M30 239H438" stroke="#a58ac7" stroke-width="2"/><rect x="94" y="38" width="292" height="180" rx="13" fill="#392357"/><rect x="105" y="49" width="270" height="157" rx="5" fill="#fff"/><rect x="105" y="49" width="270" height="30" rx="5" fill="#4b2e83"/><text x="119" y="69" fill="white" font-family="Arial" font-weight="bold" font-size="15">UPShub</text><g fill="#eee6f9"><rect x="120" y="94" width="74" height="47" rx="7"/><rect x="203" y="94" width="74" height="47" rx="7"/><rect x="286" y="94" width="74" height="47" rx="7"/><rect x="120" y="152" width="145" height="39" rx="5"/><rect x="274" y="152" width="86" height="39" rx="5"/></g><g font-family="Arial" fill="#6940a5" font-size="23" text-anchor="middle"><text x="157" y="126">✓</text><text x="240" y="126">Aa</text><text x="323" y="126">↗</text></g><path d="M56 218H423L400 237H79Z" fill="url(#upsHeroGradient)"/><rect x="25" y="202" width="75" height="15" rx="4" fill="#9269c9"/><rect x="17" y="218" width="89" height="17" rx="4" fill="#59338e"/><path d="M390 204h34l-6 31h-22z" fill="#6f49a6"/><path d="M406 205q-35-52-9-49q15 3 12 39q13-55 28-35q12 12-25 45" fill="#a68acb"/></svg></div></section><section id="modernResources"><h2 class="section-title">Teaching &amp; Academic Resources</h2><p style="font-size:14px;color:#666">Curriculum guides, templates, and classroom materials.</p><div class="modern-resource-grid"><a href="#portalWop"><b aria-hidden="true">▤</b>Weekly Overview for Parents</a><a href="#alternative-class-arrangement" hidden style="display:none"><b aria-hidden="true">▱</b>Alternative Class Arrangement</a><a href="#exam-paper-submissions"><b aria-hidden="true">☑</b>Test Questionnaires &amp; Pointers</a><a href="#portalDownloads"><b aria-hidden="true">↓</b>Templates &amp; Downloadables</a><a href="#portalAcademic"><b aria-hidden="true">▥</b>Academic Resources</a><a href="#portalAnnouncements" id="modernOnlineLink"><b aria-hidden="true">▷</b>Online Class Links</a></div></section>
+  <main class="container"><section id="modernHero" aria-label="Welcome to UPShub"><div><div class="modern-eyebrow">Universal Philippine School · UPShub</div><h2>One Hub for <em>Teaching, Learning and School Management</em></h2><p>Access school systems, teaching resources, academic tools, and important updates — all in one place.</p><div class="modern-actions"><a class="modern-btn" href="#managementSystemsTitle">Explore Systems →</a><a class="modern-btn secondary" href="#modernResources">Browse Resources</a></div></div><div id="modernAnnouncementPanel"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap"><h3>Announcements</h3><button type="button" id="announcementEditBtn" hidden>Edit Announcements</button></div><ul id="modernAnnouncementList" aria-live="polite"></ul></div></section><section id="modernResources"><h2 class="section-title">Teaching &amp; Academic Resources</h2><p style="font-size:14px;color:#666">Curriculum guides, templates, and classroom materials.</p><div class="modern-resource-grid"><a href="#portalWop"><b aria-hidden="true">▤</b>Weekly Overview for Parents</a><a href="#alternative-class-arrangement" hidden style="display:none"><b aria-hidden="true">▱</b>Alternative Class Arrangement</a><a href="#exam-paper-submissions"><b aria-hidden="true">☑</b>Test Questionnaires &amp; Pointers</a><a href="#portalDownloads"><b aria-hidden="true">↓</b>Templates &amp; Downloadables</a><a href="#portalAcademic"><b aria-hidden="true">▥</b>Academic Resources</a><a href="#portalAnnouncements" id="modernOnlineLink"><b aria-hidden="true">▷</b>Online Class Links</a></div></section>
 
 
     <!-- ============== ANNOUNCEMENT BOARD ============== -->
@@ -2656,5 +2683,31 @@ html{scroll-behavior:smooth}
     })();
   </script>
 <script id="ups-layout-script">(function(){const toggle=document.getElementById('layoutToggle');const key='upshub-homepage-layout';const title=document.querySelector('.header-text h1');const subtitle=document.querySelector('.header-text p');const oldTitle=title.textContent,oldSubtitle=subtitle.textContent;function apply(modern){document.body.classList.toggle('ups-modern',modern);toggle.setAttribute('aria-pressed',String(modern));toggle.textContent=modern?'◈ Classic View':'◈ Modern View';title.textContent=modern?'UPShub':oldTitle;subtitle.textContent=modern?'School Resource and Management Portal':oldSubtitle;}let saved=false;try{saved=localStorage.getItem(key)==='modern';}catch(e){}apply(saved);toggle.addEventListener('click',function(){const modern=!document.body.classList.contains('ups-modern');apply(modern);try{localStorage.setItem(key,modern?'modern':'classic');}catch(e){}});document.getElementById('modernOnlineLink').addEventListener('click',function(e){e.preventDefault();document.getElementById('openOnlineLinks').click();});})();</script>
-</body>
+<dialog id="upsResourceDialog" aria-labelledby="upsResourceTitle"><div class="ups-dialog-head"><h2 id="upsResourceTitle">Resources</h2><button type="button" id="upsResourceClose" aria-label="Close resources">×</button></div><div id="upsResourceBody"></div></dialog>
+<dialog id="upsAnnouncementDialog" aria-labelledby="upsAnnouncementTitle"><div class="ups-dialog-head"><h2 id="upsAnnouncementTitle">Edit Announcements</h2><button type="button" id="upsAnnouncementClose" aria-label="Close editor">×</button></div><div id="upsAnnouncementBody"><p>Enter one announcement per line. Changes are saved in this browser only. To publish to all teachers, export the list and update the shared portal source.</p><label for="upsAnnouncementText">Announcement list</label><textarea id="upsAnnouncementText" placeholder="Type one announcement per line"></textarea><div class="modern-actions"><button type="button" class="modern-btn" id="upsAnnouncementSave">Save locally</button><button type="button" class="modern-btn secondary" id="upsAnnouncementExport">Export list</button></div><p id="upsAnnouncementStatus" role="status"></p></div></dialog><script id="ups-compact-script">(function(){
+const byId=id=>document.getElementById(id);
+const dialog=byId('upsResourceDialog'), content=byId('upsResourceBody'), editor=byId('upsAnnouncementDialog');
+let current=null,marker=null,trigger=null;
+const isModern=()=>document.body.classList.contains('ups-modern');
+const isEditor=()=>!document.body.classList.contains('access-locked')&&byId('activeSchoolEmail').textContent.trim()==='1';
+function restore(){if(current&&marker){marker.replaceWith(current);current=null;marker=null;}if(trigger){trigger.focus();trigger=null;}}
+dialog.addEventListener('close',restore);
+byId('upsResourceClose').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
+const resourceIds=['portalWop','exam-paper-submissions','portalDownloads','portalAcademic'];
+document.querySelectorAll('#modernResources a').forEach(link=>{const id=link.getAttribute('href').slice(1);if(!resourceIds.includes(id))return;link.setAttribute('aria-haspopup','dialog');link.addEventListener('click',e=>{if(!isModern())return;e.preventDefault();const section=byId(id);if(!section||dialog.open)return;trigger=link;current=section;marker=document.createComment('resource-original-position');section.before(marker);content.append(section);byId('upsResourceTitle').textContent=section.querySelector('h2').textContent.trim();dialog.showModal();section.querySelectorAll('.accordion.active').forEach(button=>{const p=button.nextElementSibling;if(p)p.style.maxHeight=p.scrollHeight+'px';});});});
+const key='upshub-announcement-draft-v1';
+const defaultAnnouncements=[document.querySelector('.announcement-moving').textContent.trim(),document.querySelector('.announcement-details').textContent.replace(/\s+/g,' ').trim()];
+let entries=defaultAnnouncements.slice();
+try{const raw=localStorage.getItem(key);if(raw!==null){const parsed=JSON.parse(raw);if(Array.isArray(parsed)&&parsed.every(x=>typeof x==='string'))entries=parsed;}}catch(e){}
+function render(){const list=byId('modernAnnouncementList');list.replaceChildren();(entries.length?entries:['No announcements at this time.']).forEach(item=>{const li=document.createElement('li');li.textContent=item;list.append(li);});}
+function sync(){byId('announcementEditBtn').hidden=!isEditor();if(!isEditor()&&editor.open)editor.close();}
+new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:['class']});new MutationObserver(sync).observe(byId('activeSchoolEmail'),{childList:true,subtree:true,characterData:true});
+byId('announcementEditBtn').addEventListener('click',()=>{if(!isEditor())return;byId('upsAnnouncementText').value=entries.join('\n');byId('upsAnnouncementStatus').textContent='';editor.showModal();});
+byId('upsAnnouncementClose').addEventListener('click',()=>editor.close());
+function read(){return byId('upsAnnouncementText').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);}
+byId('upsAnnouncementSave').addEventListener('click',()=>{if(!isEditor())return;const next=read();try{localStorage.setItem(key,JSON.stringify(next));}catch(e){byId('upsAnnouncementStatus').textContent='Unable to save in this browser.';return;}entries=next;render();editor.close();});
+byId('upsAnnouncementExport').addEventListener('click',()=>{if(!isEditor())return;const url=URL.createObjectURL(new Blob([JSON.stringify(read(),null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='upshub-announcements.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+render();sync();
+})();</script></body>
 </html>
