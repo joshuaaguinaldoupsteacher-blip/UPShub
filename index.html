@@ -2689,7 +2689,7 @@ const byId=id=>document.getElementById(id);
 const dialog=byId('upsResourceDialog'), content=byId('upsResourceBody'), editor=byId('upsAnnouncementDialog');
 let current=null,marker=null,trigger=null;
 const isModern=()=>document.body.classList.contains('ups-modern');
-const isEditor=()=>!document.body.classList.contains('access-locked')&&byId('activeSchoolEmail').textContent.trim()==='1';
+const isEditor=()=>!document.body.classList.contains('access-locked')&&['1','joshua.aguinaldo.upsteacher@gmail.com'].includes(byId('activeSchoolEmail').textContent.trim().toLowerCase());
 function restore(){if(current&&marker){marker.replaceWith(current);current=null;marker=null;}if(trigger){trigger.focus();trigger=null;}}
 dialog.addEventListener('close',restore);
 byId('upsResourceClose').addEventListener('click',()=>dialog.close());
