@@ -576,6 +576,65 @@
     .online-class-link .external-symbol { flex-shrink: 0; font-size: 15px; }
     @media (max-width: 600px) { .online-links-overlay { padding: 12px; } .online-links-head { padding: 17px 17px 12px; } .online-links-body { padding: 8px 17px 18px; } .online-links-grid { grid-template-columns: 1fr; } }
   </style>
+
+<style id="ups-modern-style">
+#layoutToggle{position:absolute;right:0;top:50%;transform:translateY(-50%);border:1px solid #ffffff70;background:#ffffff18;color:white;padding:9px 13px;border-radius:8px;cursor:pointer;font:600 13px Arial;display:flex;align-items:center;gap:7px;z-index:2}
+#layoutToggle:hover{background:#ffffff30}#layoutToggle:focus-visible{outline:3px solid #e6d2ff;outline-offset:3px}
+#modernNav,#modernHero,#modernResources,#modernFooter{display:none}
+body.ups-modern{background:#f5f3fa;color:#241a35}
+.ups-modern .header{background:linear-gradient(110deg,#25143e,#4b2e83);padding:18px 4%;min-height:88px}
+.ups-modern .header-brand{justify-content:flex-start;gap:18px}
+.ups-modern .school-logo{position:static;transform:none;width:56px;height:56px;flex-shrink:0}
+.ups-modern .header-text{text-align:left;padding:0;flex-shrink:0}
+.ups-modern .header-text h1{font-size:24px;letter-spacing:-.6px}
+.ups-modern .header-text p{font-size:12px}
+.ups-modern #modernNav{display:flex;gap:18px;align-items:center;margin-left:auto;margin-right:150px;flex-wrap:wrap}
+#modernNav a{color:#fff;text-decoration:none;font-size:13px;font-weight:600}
+#modernNav a:hover{text-decoration:underline}
+.ups-modern .portal-access-bar{background:#eee8f7;padding:7px 4%}
+.ups-modern .container{width:92%;max-width:1400px;margin:24px auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;align-items:start}
+.ups-modern .container>br{display:none}
+.ups-modern .container>section{grid-column:1/-1;margin:0;border:1px solid #e5def0;box-shadow:0 4px 18px #38205b0b;border-radius:16px;padding:24px}
+.ups-modern #modernHero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;overflow:hidden;min-height:280px;background:linear-gradient(115deg,#fff 8%,#f1e9fc 65%,#d9c4f4);padding:34px;gap:24px;order:0}
+.modern-eyebrow{font-size:11px;letter-spacing:2.4px;color:#7751ac;font-weight:bold;text-transform:uppercase}
+#modernHero h2{font-size:clamp(28px,3.4vw,49px);letter-spacing:-1.6px;line-height:1.09;margin:12px 0;color:#26153f}
+#modernHero h2 em{color:#6940a5;font-style:normal}
+#modernHero p{font-size:16px;line-height:1.6;color:#594b69;max-width:530px}
+.modern-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.modern-btn{display:inline-block;text-decoration:none;padding:12px 19px;border:1px solid #6940a5;border-radius:9px;background:#6940a5;color:white;font-weight:bold;font-size:14px}
+.modern-btn.secondary{background:white;color:#6940a5}
+.modern-illustration{position:relative;min-width:0;display:flex;align-items:center;justify-content:center}
+.modern-illustration svg{width:100%;max-width:430px;height:auto}
+.ups-modern .management-systems{order:1}
+.ups-modern .systems-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ups-modern .system-link{background:#fbf9ff;border:1px solid #e4d9f2;border-radius:12px;min-height:145px;padding:18px;position:relative}
+.ups-modern .system-link:hover{background:#f1e9fc}
+.ups-modern .system-name{font-size:16px}
+.ups-modern .system-name:before{display:block;width:38px;height:38px;line-height:38px;text-align:center;background:linear-gradient(140deg,#9670ce,#4b2e83);color:white;border-radius:10px;margin-bottom:10px;font-size:22px;content:"▤"}
+.ups-modern .system-link:nth-of-type(2) .system-name:before{content:"✓"}
+.ups-modern .system-link:nth-of-type(4) .system-name:before{content:"Aa"}
+.ups-modern .system-link:nth-of-type(5) .system-name:before{content:"↗"}
+.ups-modern .system-action{margin-top:auto}
+.ups-modern #modernResources{display:block;grid-column:1;order:2}
+.modern-resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:15px}
+.modern-resource-grid a{background:#f7f2fc;color:#4b2e83;border:1px solid #e6dcf2;padding:16px;border-radius:10px;text-decoration:none;font-size:14px;font-weight:bold;display:flex;gap:10px;align-items:center}
+.modern-resource-grid a:hover{background:#e9def7}.modern-resource-grid b{font-size:24px}
+.ups-modern .announcement-board{grid-column:2;order:3;border-left:4px solid #9571c5}
+.ups-modern .announcement-window{background:#f3edfb;border-color:#e2d5f2}
+.ups-modern .announcement-moving{animation:none;white-space:normal;padding:0 14px;color:#57328a;font-size:14px;line-height:1.5}
+.ups-modern .announcement-details{font-size:14px;color:#51455e}
+.ups-modern .online-links-trigger{margin:15px 0 0}
+.ups-modern .resource-section{order:4}
+.ups-modern .section-title,.ups-modern .announcement-board h2{font-size:21px;letter-spacing:-.35px}
+.ups-modern .accordion{background:#f0e9f9;border:1px solid #e3d8f1;font-size:15px}
+.ups-modern .week-link{border-color:#e4dcee}
+.ups-modern footer{background:#2c1946;color:#e7d9fa;padding:25px 4%;margin-top:30px}
+.ups-modern #modernFooter{display:block;margin-bottom:8px;font-weight:bold;font-size:18px;color:#fff}
+html{scroll-behavior:smooth}
+@media(max-width:1050px){.ups-modern #modernNav{display:none}.ups-modern .systems-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.header-brand{min-height:65px}#layoutToggle{position:static;transform:none;margin-left:auto;flex-shrink:0;font-size:11px;padding:8px}.header-text{padding:0 75px}.header-brand:has(#layoutToggle){flex-wrap:wrap}.header-brand:has(#layoutToggle) #layoutToggle{margin:8px auto 0}.ups-modern .header-brand{flex-wrap:wrap}.ups-modern .header-text{flex:1;min-width:120px}.ups-modern .header-text h1{font-size:20px}.ups-modern .container{display:flex;flex-direction:column;width:94%;gap:16px}.ups-modern .container>section{width:100%;padding:18px}.ups-modern #modernHero{grid-template-columns:1fr;padding:24px}.modern-illustration svg{max-width:260px}.ups-modern .systems-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.ups-modern .system-link{padding:12px}.modern-resource-grid{grid-template-columns:1fr}.ups-modern .term-columns,.ups-modern .bow-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 
 
@@ -616,7 +675,7 @@
       <div class="header-text">
         <h1>UPS Teacher Resource Portal</h1>
         <p>School Files and Weekly Resources</p>
-      </div>
+      </div><nav id="modernNav" aria-label="Portal navigation"><a href="#modernHero">Home</a><a href="#managementSystemsTitle">Systems</a><a href="#modernResources">Resources</a><a href="#portalAnnouncements">Announcements</a></nav><button type="button" id="layoutToggle" aria-pressed="false" title="Switch homepage layout">◈ Modern View</button>
     </div>
   </header>
     <div class="portal-access-bar" id="portalAccessBar" hidden>
@@ -626,12 +685,12 @@
 
 
 
-  <main class="container">
+  <main class="container"><section id="modernHero" aria-label="Welcome to UPShub"><div><div class="modern-eyebrow">Universal Philippine School · UPShub</div><h2>One Hub for <em>Teaching, Learning and School Management</em></h2><p>Access school systems, teaching resources, academic tools, and important updates — all in one place.</p><div class="modern-actions"><a class="modern-btn" href="#managementSystemsTitle">Explore Systems →</a><a class="modern-btn secondary" href="#modernResources">Browse Resources</a></div></div><div class="modern-illustration" aria-hidden="true"><svg viewBox="0 0 460 270" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="upsHeroGradient" x2="1" y2="1"><stop stop-color="#9f7ad6"/><stop offset="1" stop-color="#4b2e83"/></linearGradient></defs><circle cx="250" cy="130" r="122" fill="#e6d7f7"/><circle cx="386" cy="48" r="22" fill="#fff" opacity=".65"/><path d="M30 239H438" stroke="#a58ac7" stroke-width="2"/><rect x="94" y="38" width="292" height="180" rx="13" fill="#392357"/><rect x="105" y="49" width="270" height="157" rx="5" fill="#fff"/><rect x="105" y="49" width="270" height="30" rx="5" fill="#4b2e83"/><text x="119" y="69" fill="white" font-family="Arial" font-weight="bold" font-size="15">UPShub</text><g fill="#eee6f9"><rect x="120" y="94" width="74" height="47" rx="7"/><rect x="203" y="94" width="74" height="47" rx="7"/><rect x="286" y="94" width="74" height="47" rx="7"/><rect x="120" y="152" width="145" height="39" rx="5"/><rect x="274" y="152" width="86" height="39" rx="5"/></g><g font-family="Arial" fill="#6940a5" font-size="23" text-anchor="middle"><text x="157" y="126">✓</text><text x="240" y="126">Aa</text><text x="323" y="126">↗</text></g><path d="M56 218H423L400 237H79Z" fill="url(#upsHeroGradient)"/><rect x="25" y="202" width="75" height="15" rx="4" fill="#9269c9"/><rect x="17" y="218" width="89" height="17" rx="4" fill="#59338e"/><path d="M390 204h34l-6 31h-22z" fill="#6f49a6"/><path d="M406 205q-35-52-9-49q15 3 12 39q13-55 28-35q12 12-25 45" fill="#a68acb"/></svg></div></section><section id="modernResources"><h2 class="section-title">Teaching &amp; Academic Resources</h2><p style="font-size:14px;color:#666">Curriculum guides, templates, and classroom materials.</p><div class="modern-resource-grid"><a href="#portalWop"><b aria-hidden="true">▤</b>Weekly Overview for Parents</a><a href="#alternative-class-arrangement"><b aria-hidden="true">▱</b>Alternative Class Arrangement</a><a href="#exam-paper-submissions"><b aria-hidden="true">☑</b>Test Questionnaires &amp; Pointers</a><a href="#portalDownloads"><b aria-hidden="true">↓</b>Templates &amp; Downloadables</a><a href="#portalAcademic"><b aria-hidden="true">▥</b>Academic Resources</a><a href="#portalAnnouncements" id="modernOnlineLink"><b aria-hidden="true">▷</b>Online Class Links</a></div></section>
 
 
     <!-- ============== ANNOUNCEMENT BOARD ============== -->
 
-    <section class="announcement-board">
+    <section class="announcement-board" id="portalAnnouncements">
 
       <h2>Announcements</h2>
 
@@ -689,7 +748,7 @@
 
     <!-- ============== WEEKLY OVERVIEW ============== -->
 
-    <section class="resource-section">
+    <section class="resource-section" id="portalWop">
 
       <h2 class="section-title">
         Weekly Overview for Parents (WOP)
@@ -1084,7 +1143,7 @@
 <br>
 <!-- ============== 2026-2027 DOWNLOADABLES ============== -->
 
-    <section class="resource-section">
+    <section class="resource-section" id="portalDownloads">
 
       <h2 class="section-title">
         2026-2027 DOWNLOADABLES
@@ -1692,7 +1751,7 @@
 
 <!-- ============== ACADEMIC RESOURCES ============== -->
 
-    <section class="resource-section">
+    <section class="resource-section" id="portalAcademic">
 
       <h2 class="section-title">
         ACADEMIC RESOURCES
@@ -2297,7 +2356,7 @@
   </main>
 
 
-  <footer>
+  <footer><div id="modernFooter">UPShub · Universal Philippine School</div>
     UPS Teacher Resource Portal | Academic Year 2026–2027
   </footer>
 
@@ -2596,5 +2655,6 @@
       });
     })();
   </script>
+<script id="ups-layout-script">(function(){const toggle=document.getElementById('layoutToggle');const key='upshub-homepage-layout';const title=document.querySelector('.header-text h1');const subtitle=document.querySelector('.header-text p');const oldTitle=title.textContent,oldSubtitle=subtitle.textContent;function apply(modern){document.body.classList.toggle('ups-modern',modern);toggle.setAttribute('aria-pressed',String(modern));toggle.textContent=modern?'◈ Classic View':'◈ Modern View';title.textContent=modern?'UPShub':oldTitle;subtitle.textContent=modern?'School Resource and Management Portal':oldSubtitle;}let saved=false;try{saved=localStorage.getItem(key)==='modern';}catch(e){}apply(saved);toggle.addEventListener('click',function(){const modern=!document.body.classList.contains('ups-modern');apply(modern);try{localStorage.setItem(key,modern?'modern':'classic');}catch(e){}});document.getElementById('modernOnlineLink').addEventListener('click',function(e){e.preventDefault();document.getElementById('openOnlineLinks').click();});})();</script>
 </body>
 </html>
