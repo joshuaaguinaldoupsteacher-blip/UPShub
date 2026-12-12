@@ -644,10 +644,14 @@ html{scroll-behavior:smooth}
 .ups-modern .container>section.resource-section,.ups-modern .container>#portalAnnouncements{display:none}
 .ups-modern #modernAnnouncementPanel{background:#fff;border:1px solid #e3d8f1;border-radius:14px;padding:20px;min-width:0}
 #modernAnnouncementPanel h3{color:#4b2e83;font-size:20px;margin:0}
-/* Announcements heading: subtle double heartbeat without moving the layout. */
-#modernAnnouncementPanel h3,#portalAnnouncements>h2{animation:upsAnnouncementHeartbeat 2.6s ease-in-out infinite;transform-origin:left center;width:fit-content}
-@keyframes upsAnnouncementHeartbeat{0%,28%,48%,100%{transform:scale(1)}14%{transform:scale(1.08)}38%{transform:scale(1.05)}}
-@media(prefers-reduced-motion:reduce){#modernAnnouncementPanel h3,#portalAnnouncements>h2{animation:none}}
+/* Visible heartbeat on the heading text only; the header layout stays fixed. */
+.ups-announcement-heartbeat{display:inline-block;transform-origin:left center;animation:upsAnnouncementHeartbeat 1.8s ease-in-out infinite;color:#4b2e83;will-change:transform}
+@keyframes upsAnnouncementHeartbeat{
+ 0%,30%,60%,100%{transform:scale(1);color:#4b2e83;text-shadow:none}
+ 15%{transform:scale(1.20);color:#7939bb;text-shadow:0 0 9px #b998e6}
+ 45%{transform:scale(1.13);color:#7939bb;text-shadow:0 0 6px #b998e6}
+}
+@media(prefers-reduced-motion:reduce){.ups-announcement-heartbeat{animation:none;color:#7939bb;text-decoration:underline;text-underline-offset:4px}}
 #modernAnnouncementPanel ul{margin:14px 0 0;padding-left:21px;color:#4b2e83;max-height:220px;overflow:auto}
 #modernAnnouncementPanel li{padding:9px 0;border-bottom:1px solid #eee6f7;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.5}
 #modernAnnouncementPanel li:last-child{border:0}
@@ -727,14 +731,14 @@ html{scroll-behavior:smooth}
 
 
 
-  <main class="container"><section id="modernHero" aria-label="Welcome to UPShub"><div><div class="modern-eyebrow">Universal Philippine School · UPShub</div><h2>One Hub for <em>Teaching, Learning and School Management</em></h2><p>Access school systems, teaching resources, academic tools, and important updates — all in one place.</p><div class="modern-actions"><a class="modern-btn" href="#managementSystemsTitle">Explore Systems →</a><a class="modern-btn secondary" href="#modernResources">Browse Resources</a></div></div><div id="modernAnnouncementPanel"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap"><h3>Announcements</h3><button type="button" id="announcementEditBtn" hidden>Edit Announcements</button></div><ul id="modernAnnouncementList" aria-live="polite"></ul></div></section><section id="modernResources"><h2 class="section-title">Teaching &amp; Academic Resources</h2><p style="font-size:14px;color:#666">Curriculum guides, templates, and classroom materials.</p><div class="modern-resource-grid"><a href="#portalWop"><b aria-hidden="true">▤</b>Weekly Overview for Parents</a><a href="#alternative-class-arrangement" hidden style="display:none"><b aria-hidden="true">▱</b>Alternative Class Arrangement</a><a href="#exam-paper-submissions"><b aria-hidden="true">☑</b>Test Questionnaires &amp; Pointers</a><a href="#portalDownloads"><b aria-hidden="true">↓</b>Templates &amp; Downloadables</a><a href="#portalAcademic"><b aria-hidden="true">▥</b>Academic Resources</a><a href="#portalAnnouncements" id="modernOnlineLink"><b aria-hidden="true">▷</b>Online Class Links</a></div></section>
+  <main class="container"><section id="modernHero" aria-label="Welcome to UPShub"><div><div class="modern-eyebrow">Universal Philippine School · UPShub</div><h2>One Hub for <em>Teaching, Learning and School Management</em></h2><p>Access school systems, teaching resources, academic tools, and important updates — all in one place.</p><div class="modern-actions"><a class="modern-btn" href="#managementSystemsTitle">Explore Systems →</a><a class="modern-btn secondary" href="#modernResources">Browse Resources</a></div></div><div id="modernAnnouncementPanel"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap"><h3><span class="ups-announcement-heartbeat">Announcements</span></h3><button type="button" id="announcementEditBtn" hidden>Edit Announcements</button></div><ul id="modernAnnouncementList" aria-live="polite"></ul></div></section><section id="modernResources"><h2 class="section-title">Teaching &amp; Academic Resources</h2><p style="font-size:14px;color:#666">Curriculum guides, templates, and classroom materials.</p><div class="modern-resource-grid"><a href="#portalWop"><b aria-hidden="true">▤</b>Weekly Overview for Parents</a><a href="#alternative-class-arrangement" hidden style="display:none"><b aria-hidden="true">▱</b>Alternative Class Arrangement</a><a href="#exam-paper-submissions"><b aria-hidden="true">☑</b>Test Questionnaires &amp; Pointers</a><a href="#portalDownloads"><b aria-hidden="true">↓</b>Templates &amp; Downloadables</a><a href="#portalAcademic"><b aria-hidden="true">▥</b>Academic Resources</a><a href="#portalAnnouncements" id="modernOnlineLink"><b aria-hidden="true">▷</b>Online Class Links</a></div></section>
 
 
     <!-- ============== ANNOUNCEMENT BOARD ============== -->
 
     <section class="announcement-board" id="portalAnnouncements">
 
-      <h2>Announcements</h2>
+      <h2><span class="ups-announcement-heartbeat">Announcements</span></h2>
 
       <div class="announcement-window">
 
